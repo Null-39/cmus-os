@@ -1,0 +1,21 @@
+name: Build ISO
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Build
+        run: |
+          docker run --rm --privileged -v "$PWD:/work" debian:trixie bash -ec '
+            apt-get update
+            apt-get install -y live-build debootstrap xorriso unzip ca-certificates
+            unzip /work/debian-cmus-os-fixed.zip -d /tmp
+            cd /tmp/debian-cmus-os
+            sh build.sh
+            cp *.iso /work/
+          '
+      - uses: actions/upload-artifact@v7
+        with:
+          name: cmus-os-iso
+          path: "*.iso"
