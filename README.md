@@ -1,1 +1,1 @@
-# d-cmus
+# cmus-os
