@@ -10,7 +10,7 @@ jobs:
           docker run --rm --privileged -v "$PWD:/work" debian:trixie bash -ec '
             apt-get update
             apt-get install -y live-build debootstrap xorriso unzip ca-certificates
-            unzip /work/debian-cmus-os-fixed.zip -d /tmp
+            unzip /work/cmus-os.zip -d /tmp
             cd /tmp/debian-cmus-os
             sh build.sh
             cp *.iso /work/
