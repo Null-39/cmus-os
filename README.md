@@ -1,18 +1,18 @@
 # cmus-os
 
-A minimal, music-focused Linux that boots straight into [cmus](https://cmus.github.io/).
+A minimal Debian 13 system that boots straight into [cmus](https://cmus.github.io/).
 
-- Based on Debian 13 (amd64)
-- Live USB and installer
-- No desktop environment, keyboard-driven
-- Wi-Fi and extra packages when you want them
+- Live USB and installer (amd64)
+- `/music` storage saved on the USB
+- Plug that USB into an installed cmus-os PC to import music
+- English and Japanese text
 
 ## Build
 
-Run **Actions → Build ISO**, then download `cmus-os-iso`.
+**Actions → Build ISO → Run workflow**, then download `cmus-os-iso`.
 
 ## Status
 
-Experimental and untested. Installing can erase your drive, so back up first.
+Experimental. Audio support varies by hardware. Installing can erase your drive, so back up first.
 
 *Unofficial project, not affiliated with cmus or Debian.*
