@@ -1,10 +1,10 @@
-# cmus-os
+# ongaku-os
 
 A minimal Debian 13 system that boots straight into [cmus](https://cmus.github.io/).
 
 - Live USB and installer (amd64)
 - `/music` storage saved on the USB
-- Plug that USB into an installed cmus-os PC to import music
+- Plug that USB into an installed ongaku-os PC to import music
 - English and Japanese text
 
 ## Build
