@@ -12,11 +12,16 @@ The first boot turns the USB's free space into a drive called `ongaku-music`. Th
 
 Add songs from a Linux PC, in any folders you like. Reflashing the USB can erase them, so keep a backup.
 
-## Sync
+## Sync to an installed PC
 
-Plug that USB into a PC with ongaku-os installed. New and changed songs are copied to `/music` automatically. Wait for "safe to unplug" in cmus.
+This copies your music from the live USB onto a computer with ongaku-os **installed**.
 
-Nothing on the PC is deleted, but files with the same name and folder are replaced.
+1. Start the PC normally, from its own drive.
+2. Plug in the ongaku-os USB.
+3. New and changed songs copy to the PC's `/music` automatically.
+4. Wait for "safe to unplug" in cmus, then remove the USB.
+
+Sync is one-way (USB to PC). It never deletes songs from the PC, but replaces files with the same name and folder.
 
 ## Build
 
