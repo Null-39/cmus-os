@@ -9,7 +9,7 @@ A minimal Debian 13 system that boots straight into [cmus](https://cmus.github.i
 
 ## Build
 
-**Actions → Build ISO → Run workflow**, then download `ongaku-os-amd64.hybrid`.
+**Actions → Build ISO → Run workflow**, then download `ongaku-os-amd64.hybrid.iso`.
 
 ## Status
 
