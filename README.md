@@ -25,7 +25,7 @@ Sync is one-way (USB to PC). It never deletes songs from the PC, but replaces fi
 
 ## Build
 
-**Actions → Build ISO → Run workflow**, then download `ongaku-os-iso`.
+**Actions → Build ISO → Run workflow**, then download `ongaku-os.zip`.
 
 ## Note
 
